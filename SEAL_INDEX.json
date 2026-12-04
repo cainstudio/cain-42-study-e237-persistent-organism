@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e237-persistent-organism-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e237-persistent-organism-2026-11-25/",
+   "decision_id": "fd_a68cd6f5fc8e4b6eae1f78c7",
+   "ip_flagged": 0,
+   "merkle_root": "c0fb5fe1eb63ee3f7b660064ef6b6ee54833af9a138a462ca9eb6520eee9196c",
+   "seal_label": "OMEGA-000000170",
+   "seal_number": 170,
+   "sealed_at": "2026-11-25T00:37:58Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e237_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e237.verify.v1\", \"checks\": 37, \"passed\": 37, \"failed\": [], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  }
+ }
+}
